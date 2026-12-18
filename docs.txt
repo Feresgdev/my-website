@@ -1,0 +1,12 @@
+Press Start 2P
+https://retroui.io/ UI
+https://www.8bitcn.com/docs/components ui
+https://webdev.teknium.io/ cool libraries center
+Driver.js
+normal ui inspiration : https://marjoballabani.me/  |||   https://studiodiskette.framer.website/ || https://arcade-resume.framer.website/#skills
+drag and drop : https://dndkit.com/
+winbox
+winbox.js for draggable windows
+
+
+	

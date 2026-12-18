@@ -1,0 +1,13 @@
+@import 'tailwindcss';
+
+body {
+	background: var(--background);
+	color: var(--foreground);
+
+	--font-pixel: var(--font-pixelify);
+	font-family: var(--font-pixel), sans-serif;
+}
+
+button {
+	cursor: pointer;
+}
